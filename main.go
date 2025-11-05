@@ -39,6 +39,7 @@ func mainHandle(w http.ResponseWriter, req *http.Request) {
 				found = append(found, v)
 			}
 		}
+
 		cafe = found
 	}
 	count = min(count, len(cafe))
